@@ -1,19 +1,21 @@
 {
   "compilerOptions": {
-    "skipLibCheck": true,
-    "target":           "ES2020",
-    "lib":              ["ES2020", "DOM", "DOM.Iterable"],
-    "module":           "ESNext",
-    "moduleResolution": "bundler",
-    "jsx":              "react-jsx",
-    "strict":           true,
-    "noUnusedLocals":   true,
-    "resolveJsonModule":true,
-    "isolatedModules":  true,
-    "noEmit":           true,
+    "target":                   "ES2020",
+    "lib":                      ["ES2020", "DOM", "DOM.Iterable"],
+    "module":                   "ESNext",
+    "moduleResolution":         "bundler",
+    "jsx":                      "react-jsx",
+    "strict":                   true,        // Never disable
+    "noUnusedLocals":           true,
+    "noUnusedParameters":       true,
+    "noFallthroughCasesInSwitch":true,
+    "resolveJsonModule":        true,
+    "isolatedModules":          true,
+    "noEmit":                   true,
+    "baseUrl":                  ".",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*":              ["./src/*"],
+      "@skillswap/types": ["../../packages/types/src"]
     }
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx", "src/vite-env.d.ts"],
-}
+  "include": ["src"]

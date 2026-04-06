@@ -1,22 +1,17 @@
 {
   "compilerOptions": {
-    "module": "commonjs",
-    "declaration": true,
-    "removeComments": true,
-    "emitDecoratorMetadata": true,
-    "experimentalDecorators": true,
-    "allowSyntheticDefaultImports": true,
-    "target": "ES2021",
-    "sourceMap": true,
-    "outDir": "./dist",
-    "baseUrl": "./",
-    "incremental": true,
-    "skipLibCheck": true,
-    "strictNullChecks": false,
-    "noImplicitAny": false,
-    "strictBindCallApply": false,
-    "forceConsistentCasingInFileNames": false,
-    "noFallthroughCasesInSwitch": false
-  },
-  "include": ["src/**/*"] 
+    "module":                   "commonjs",
+    "target":                   "ES2020",
+    "emitDecoratorMetadata":    true,   // Required for NestJS
+    "experimentalDecorators":   true,   // Required for NestJS
+    "strictNullChecks":         true,
+    "noImplicitAny":            true,
+    "outDir":                   "./dist",
+    "sourceMap":                true,
+    "incremental":              true,
+    "skipLibCheck":             true,
+    "paths": {
+      "@skillswap/types": ["../../packages/types/src"]
+    }
+  }
 }
